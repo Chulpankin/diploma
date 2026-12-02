@@ -1,0 +1,29 @@
+# Python
+venv/
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and downloads
+data/
+kaggle_downloads/
+
+# Model weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Archives
+*.zip
+*.7z
+*.tar.gz
+
+# Secrets
+.env
+.env.*
+kaggle.json

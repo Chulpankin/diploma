@@ -1,0 +1,17 @@
+﻿class_name,all_predictions,confident_candidates
+barretts,45,4
+bbps-0-1,41,5
+bbps-2-3,1,0
+cecum,42,11
+dyed-lifted-polyps,11,1
+dyed-resection-margins,110,20
+esophagitis,122,17
+hemorrhoids,0,0
+ileum,1,0
+impacted-stool,2,0
+polyps,1832,927
+pylorus,421,160
+retroflex-rectum,51,19
+retroflex-stomach,142,55
+ulcerative-colitis,20,0
+z-line,159,24

@@ -1,0 +1,17 @@
+﻿,barretts,bbps-0-1,bbps-2-3,cecum,dyed-lifted-polyps,dyed-resection-margins,esophagitis,hemorrhoids,ileum,impacted-stool,polyps,pylorus,retroflex-rectum,retroflex-stomach,ulcerative-colitis,z-line
+barretts,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,4
+bbps-0-1,0,63,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+bbps-2-3,0,1,109,0,0,0,0,0,0,5,0,0,0,0,0,0
+cecum,0,0,0,98,0,0,0,0,0,0,0,0,0,0,3,0
+dyed-lifted-polyps,0,0,0,0,94,6,0,0,0,0,0,0,0,0,0,0
+dyed-resection-margins,0,0,0,0,4,95,0,0,0,0,0,0,0,0,0,0
+esophagitis,6,0,0,0,0,0,49,0,0,0,0,0,0,0,0,11
+hemorrhoids,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+ileum,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+impacted-stool,0,0,0,0,0,0,0,0,0,13,0,0,0,0,0,0
+polyps,0,0,0,0,0,0,0,0,0,0,101,0,1,0,1,0
+pylorus,2,0,0,0,0,0,0,0,0,0,2,94,0,1,0,1
+retroflex-rectum,0,0,0,0,0,0,0,0,0,0,0,0,39,0,0,0
+retroflex-stomach,0,0,0,0,0,0,0,0,0,0,0,0,1,75,0,0
+ulcerative-colitis,0,0,0,0,0,0,0,0,0,0,2,0,2,0,80,0
+z-line,2,0,0,0,0,0,6,0,0,0,0,0,0,0,0,85

@@ -1,0 +1,21 @@
+{
+  "model": "EfficientNet-B0",
+  "classes": 16,
+  "best_epoch": 7,
+  "validation_best_macro_f1": 0.8488368431445434,
+  "split_sizes": {
+    "train": 8528,
+    "validation": 1069,
+    "test": 1065
+  },
+  "test": {
+    "loss": 0.16895309093412658,
+    "accuracy": 0.9483568075117371,
+    "macro_f1": 0.859749579595591,
+    "weighted_f1": 0.9489538346013828,
+    "macro_precision": 0.8523768335493056,
+    "macro_recall": 0.8712914022760025,
+    "weighted_precision": 0.9506733362243176,
+    "weighted_recall": 0.9483568075117371
+  }
+}

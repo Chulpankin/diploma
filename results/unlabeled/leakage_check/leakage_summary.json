@@ -1,0 +1,35 @@
+{
+  "labeled_total": 10662,
+  "labeled_splits": {
+    "test": 1065,
+    "train": 8528,
+    "validation": 1069
+  },
+  "unlabeled_checked": 3000,
+  "exact_duplicate_images": 0,
+  "possible_near_duplicate_images": 89,
+  "image_errors": 0,
+  "near_check_enabled": true,
+  "near_threshold": 4,
+  "confident": {
+    "input": 1243,
+    "exported": 1203,
+    "excluded_by_reason": {
+      "possible_near_duplicate": 40
+    }
+  },
+  "capped": {
+    "input": 356,
+    "exported": 345,
+    "excluded_by_reason": {
+      "possible_near_duplicate": 11
+    }
+  },
+  "elapsed_seconds": 227.7,
+  "warnings": [
+    "Cleaned exports are NOT validated labels and must be reviewed before retraining.",
+    "dHash is a heuristic: near duplicates require visual review; false positives and negatives are possible.",
+    "Cannot detect patient-level overlap because patient identifiers are unavailable.",
+    "Do not alter train/validation/test partitions based on test-set performance."
+  ]
+}

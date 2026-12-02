@@ -1,0 +1,10 @@
+{
+  "source": "data\\hyper-kvasir-unlabeled-images.zip",
+  "requested": 3000,
+  "selected": 3000,
+  "candidates": 99417,
+  "skipped": 0,
+  "seed": 42,
+  "manifest": "results\\unlabeled\\sample_manifest.csv",
+  "output_dir": "data\\unlabeled_sample"
+}

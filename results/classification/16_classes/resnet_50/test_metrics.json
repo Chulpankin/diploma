@@ -1,0 +1,21 @@
+{
+  "model": "ResNet-50",
+  "classes": 16,
+  "best_epoch": 4,
+  "validation_best_macro_f1": 0.8389406713385185,
+  "split_sizes": {
+    "train": 8528,
+    "validation": 1069,
+    "test": 1065
+  },
+  "test": {
+    "loss": 0.2304605220827086,
+    "accuracy": 0.9380281690140845,
+    "macro_f1": 0.7768268506515261,
+    "weighted_f1": 0.9382115463983193,
+    "macro_precision": 0.7717405343591377,
+    "macro_recall": 0.7858741186285295,
+    "weighted_precision": 0.9407973142005728,
+    "weighted_recall": 0.9380281690140845
+  }
+}

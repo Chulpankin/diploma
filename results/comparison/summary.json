@@ -1,0 +1,16 @@
+{
+  "n_test": 100,
+  "image_size": 128,
+  "threshold": 0.5,
+  "unet_best_epoch": 19,
+  "deeplab_best_epoch": 16,
+  "unet_mean_dice": 0.7257992178880645,
+  "deeplab_mean_dice": 0.7736783601981818,
+  "unet_mean_iou": 0.6231471550494949,
+  "deeplab_mean_iou": 0.6791110148421179,
+  "mean_delta_dice": 0.04787914231011727,
+  "mean_delta_iou": 0.0559638597926229,
+  "deeplab_better_count": 54,
+  "unet_better_count": 44,
+  "approximately_equal_count": 2
+}

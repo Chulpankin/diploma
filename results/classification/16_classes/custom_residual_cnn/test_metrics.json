@@ -1,0 +1,21 @@
+{
+  "model": "Custom-Residual-CNN",
+  "classes": 16,
+  "best_epoch": 10,
+  "validation_best_macro_f1": 0.6596366800247628,
+  "split_sizes": {
+    "train": 8528,
+    "validation": 1069,
+    "test": 1065
+  },
+  "test": {
+    "loss": 0.6206584202011985,
+    "accuracy": 0.7737089201877935,
+    "macro_f1": 0.6126167610163847,
+    "weighted_f1": 0.7591301725130098,
+    "macro_precision": 0.6379378246038496,
+    "macro_recall": 0.6296256151555192,
+    "weighted_precision": 0.7957903319671138,
+    "weighted_recall": 0.7737089201877935
+  }
+}

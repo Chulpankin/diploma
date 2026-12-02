@@ -1,0 +1,9 @@
+classes,model,accuracy,macro_f1,weighted_f1,test_loss,source
+16,EfficientNet-B0,0.949296,0.833446,0.950033,0.186235,previous Colab experiment (user-reported)
+16,ResNet-50,0.947418,0.783866,0.945419,0.224802,previous Colab experiment (user-reported)
+16,DenseNet-121,0.938028,0.776974,0.935358,0.252906,previous Colab experiment (user-reported)
+16,Custom-Residual-CNN,0.789671,0.638596,0.782537,0.588665,previous Colab experiment (user-reported)
+23,EfficientNet-B0,,0.6691,,,previous Colab experiment (user-reported)
+23,ResNet-50,,0.6281,,,previous Colab experiment (user-reported)
+23,DenseNet-121,,0.5893,,,previous Colab experiment (user-reported)
+23,Custom-Residual-CNN,,0.4590,,,previous Colab experiment (user-reported)

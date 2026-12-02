@@ -1,0 +1,21 @@
+{
+  "model": "DenseNet-121",
+  "classes": 16,
+  "best_epoch": 10,
+  "validation_best_macro_f1": 0.8444244624424773,
+  "split_sizes": {
+    "train": 8528,
+    "validation": 1069,
+    "test": 1065
+  },
+  "test": {
+    "loss": 0.21927759732150345,
+    "accuracy": 0.939906103286385,
+    "macro_f1": 0.77742667971067,
+    "weighted_f1": 0.9401616953128586,
+    "macro_precision": 0.770505722552687,
+    "macro_recall": 0.7905418592975304,
+    "weighted_precision": 0.942850861027129,
+    "weighted_recall": 0.939906103286385
+  }
+}

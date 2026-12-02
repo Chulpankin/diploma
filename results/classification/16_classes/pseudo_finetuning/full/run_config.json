@@ -1,0 +1,56 @@
+{
+  "fingerprint": {
+    "base_sha256": "06eb07126eae9d6c43c69ea2a404a91d911aded32badf805640bf3f0f06dd562",
+    "source_sha256": "2df75580bccbb3502d4510aedc661bfeb10c1b03a3674052188c8ce617198d70",
+    "pseudo_weight": 0.25,
+    "seed": 42,
+    "lr": 2e-05,
+    "batch_size": 4,
+    "rejected_hashes": [],
+    "labeled_splits": {
+      "train": 8528,
+      "validation": 1069,
+      "test": 1065
+    },
+    "allow_unverified": true,
+    "clinical_validation_status": "NOT_VALIDATED"
+  },
+  "mode": "full",
+  "base_epoch": 8,
+  "base_sha256": "06eb07126eae9d6c43c69ea2a404a91d911aded32badf805640bf3f0f06dd562",
+  "labeled_splits": {
+    "train": 8528,
+    "validation": 1069,
+    "test": 1065
+  },
+  "candidate_input": 1203,
+  "manual_rejected_from_candidates": 0,
+  "pseudo_kept": 1203,
+  "class_counts": {
+    "polyps": 897,
+    "pylorus": 158,
+    "retroflex-stomach": 49,
+    "cecum": 11,
+    "dyed-resection-margins": 18,
+    "retroflex-rectum": 19,
+    "esophagitis": 17,
+    "z-line": 24,
+    "barretts": 4,
+    "bbps-0-1": 5,
+    "dyed-lifted-polyps": 1
+  },
+  "manual_review": {
+    "reviewed": 0,
+    "correct": 0,
+    "incorrect": 0,
+    "accuracy_on_reviewed": null,
+    "inconsistent": []
+  },
+  "pseudo_weight": 0.25,
+  "data_source": "results\\unlabeled\\leakage_check\\confident_no_overlap.csv",
+  "source_sha256": "2df75580bccbb3502d4510aedc661bfeb10c1b03a3674052188c8ce617198d70",
+  "expert_review_required": false,
+  "unverified_training": true,
+  "clinical_validation_status": "NOT_VALIDATED",
+  "note": "Pseudo-labels are automatically generated, NOT clinically validated. No patient-level split identifiers available."
+}

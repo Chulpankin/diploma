@@ -1,0 +1,20 @@
+{
+  "model": "U-Net",
+  "best_epoch": 19,
+  "best_val_dice": 0.7728997464007024,
+  "test": {
+    "loss": 0.5381519247591495,
+    "dice": 0.725799218436341,
+    "iou": 0.6231471570782467
+  },
+  "n_train": 800,
+  "n_validation": 100,
+  "n_test": 100,
+  "config": {
+    "image_size": 128,
+    "base": 16,
+    "seed": 42,
+    "lr": 0.001,
+    "batch_size": 2
+  }
+}

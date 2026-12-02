@@ -1,0 +1,41 @@
+{
+  "all_predictions": 3000,
+  "confident_candidates": 1243,
+  "threshold": 0.95,
+  "cap_per_class": 100,
+  "capped_candidates": 356,
+  "class_distribution_capped": {
+    "barretts": 4,
+    "bbps-0-1": 5,
+    "cecum": 11,
+    "dyed-lifted-polyps": 1,
+    "dyed-resection-margins": 20,
+    "esophagitis": 17,
+    "polyps": 100,
+    "pylorus": 100,
+    "retroflex-rectum": 19,
+    "retroflex-stomach": 55,
+    "z-line": 24
+  },
+  "manual_review_rows": 50,
+  "reviewed": 0,
+  "correct": 0,
+  "manual_accuracy_on_reviewed": null,
+  "inconsistent_review_rows": 0,
+  "missing_review_images": 0,
+  "contact_sheets": [
+    "results\\unlabeled\\pseudo_audit\\contact_sheets\\review_01.jpg",
+    "results\\unlabeled\\pseudo_audit\\contact_sheets\\review_02.jpg"
+  ],
+  "exact_duplicate_check": {
+    "status": "not_checked",
+    "matches": null
+  },
+  "warnings": [
+    "Capped candidate CSV is preliminary; it is NOT verified training data.",
+    "A confidence threshold is not the same as correctness.",
+    "If labeled hashes were not supplied, exact leakage checks are not done.",
+    "Even with SHA-256 checks, near-duplicates and patient overlap remain unverified.",
+    "Manual review requires suitable endoscopy expertise; mark uncertain cases explicitly."
+  ]
+}

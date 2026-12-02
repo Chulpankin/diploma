@@ -1,0 +1,21 @@
+{
+  "model": "DeepLabV3+ (ResNet-18 encoder, stride 16)",
+  "best_epoch": 16,
+  "best_val_dice": 0.8280304387331627,
+  "test": {
+    "loss": 0.4456499136984348,
+    "dice": 0.7736783597681683,
+    "iou": 0.6791110149834317
+  },
+  "n_train": 800,
+  "n_validation": 100,
+  "n_test": 100,
+  "config": {
+    "model": "DeepLabV3PlusSmall-ResNet18",
+    "image_size": 128,
+    "batch_size": 2,
+    "seed": 42,
+    "lr": 0.0003,
+    "pretrained": false
+  }
+}
